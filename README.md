@@ -37,6 +37,7 @@ code/
   04_figures.R                 study timeline and VMAF schedule figures
   05_stimuli_table.R           stimuli table and SI/TI figure
   06_sensitivity.R             sensitivity of the main estimates to the protocol deviations (T8)
+  07_additional.R              Firth-penalized hazard model, model without content interest, CCC bootstrap CI, Bland-Altman trend (T9)
   siti.py                      SI/TI computation
 results/                       tables (T*.csv), model output (M*.txt), figures/
                                full stimuli list with measured VMAF, SI, TI and mean interest: results/T7_stimuli.csv
@@ -53,6 +54,7 @@ Rscript code/03_models.R
 Rscript code/04_figures.R
 Rscript code/05_stimuli_table.R
 Rscript code/06_sensitivity.R
+Rscript code/07_additional.R
 ```
 
 `01_extract.py` and `02_build_phases.py` document how the tables in `data/` were derived from the raw application logs.
