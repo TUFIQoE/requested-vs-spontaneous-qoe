@@ -1,0 +1,8 @@
+analysis,term,est,lo,hi,n
+Firth hazard,vmaf10,0.8947,0.6693,1.195,"455 rows, 10 events"
+Firth hazard,askedA,4.444,1.254,15.77,"455 rows, 10 events"
+Risk set,participant-days without a session excluded,NA,NA,NA,455 rows
+CLMM without interest,vmaf10,2.499,2.049,3.049,964 ratings
+Convergence,"max |gradient|, condition number of Hessian (no-interest model)",0.001742,NA,NA,
+Lab agreement,"Lin CCC (bootstrap 95% CI, 5000 resamples of clips)",0.9544,0.9356,0.9675,90 clips
+Lab agreement,Bland-Altman slope of difference on mean,-0.1319,-0.1852,-0.07864,p = 0.000
