@@ -1,0 +1,88 @@
+user,date,video,phase,day,vmaf_nominal,comment
+00c2c4,2022-04-21T06:12:59.496000+02:00,vmaf99_czarnaowca.mp4,3,,,"21.04 - film nie działa, po kliknięciu przycisku nic się nie włącza (3 próby), tylko szare tło"
+00c2c4,2022-04-21T16:45:18.946000+02:00,vmaf99_czarnaowca.mp4,3,,,"Gdy filmik się próbuje załadować (nadal mi nie działa - 21.04, g.16:45, próbuję od 5 rano) i wyłączy się ekran, pojawia się błąd o braku połączenia z internetem"
+00c2c4,2022-04-21T21:46:31.101000+02:00,vmaf99_czarnaowca.mp4,3,,,"21.04  g 21:45 - dziś filmik nie chciał zadziałać, nie mogłem go obejrzeć."
+00c2c4,2022-04-27T06:23:34.077000+02:00,08_vmaf99_pitbull.mp4,1,8.0,100.0,"Filmik włączył się i dosłownie po sekundzie wyłączył. Zaakceptowało mi zadanie, chciaż nie powinno"
+0d2931,2022-05-10T12:57:01.033000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Nie wiem czy to kwestia jakości połączenia ale dzisiejszy film miał dosyć słabą jakość + na początku były widoczne piksele
+27e23d,2022-04-21T06:31:34.436000+02:00,vmaf99_wmorderstwo.mp4,3,,,"W momencie załadowania filmu zostaje on automatycznie odtworzony, brakuje mi tu informacji o załadowaniu filmu oraz możliwości jego uruchomienia ręcznie."
+27e23d,2022-05-07T10:08:07.650000+02:00,18_vmaf80_strachy.mp4,1,18.0,80.0,Dziś była słaba jakość dźwięku oraz wideo
+27e23d,2022-05-09T05:49:30.589000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,"Ponownie słaba jakość wideo i dźwięku. Nie jest to problem z aplikacja, ale wcześniejsze filmy były w zdecydowanie lepszej jakości oraz z lepszym dźwiękiem."
+27e23d,2022-06-19T08:45:28.319000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,"W dniu dzisiejszym po odświeżeniu aplikacji, nie było zaplanowanego filmu"
+27e23d,2022-06-20T05:49:38+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Dziś także po odświeżeniu nie ma filmu
+3adab3,2022-06-06T20:32:54.061000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,"Wczoraj i dzisiaj aplikacja była niedostępna, ale teraz ona działa i pisze, że nie mam filmików do oglądania. Nie wiem, czy tak powinno być, myślałam, że jak aplikacja już w porządku, to powinnam mieć filmik, bo nie oglądałam ani wczoraj ani dzisiaj"
+3adab3,2022-06-21T22:28:06.772000+02:00,30_vmaf20_wemnieseks.mp4,1,30.0,20.0,"Zła jakość wideo, gdzieś 360p, może 240p, ale jestem z wifi i na pewno mam dobre połączenie"
+3adab3,2022-07-24T17:47:49.251000+02:00,01_360p_clip_1_codec_2_quality_1_out.mp4,3,,,"Przez 2 dni nie miałam filmików do obejrzenia, a dzisiaj nie włączył się dźwięk w filmiku Pomyślałam, że to może być problem z telefonem i zajrzełam w ustawienia telefonu i specjalnie nie zamknęłam applikację z filmikiem, ale kiedy otworzyłam aplikację, to filmik już liczy się jako obejrzany"
+40c71e,2022-06-06T19:02:52.341000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,"Dziś w aplikacji jest komunikat ""Wygląda na to, że nie zaplanowano filmów na dzisiejszy dzień. Wróć ponownie jutro""."
+40c71e,2022-06-07T17:49:58.713000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,Dziś również nie ma filmu do obejrzenia.
+40c71e,2022-07-22T22:27:06.786000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,"Na dziś nie ma filmu - już nie pamiętam, czy obejrzałom go może ""wczoraj"" po północy czy nie, więc wolę zgłosić."
+5542e1,2022-05-27T09:28:49.114000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,"Po naciśnięciu na ekran dolny pasek pojawia się, ale po ponownym kliknięciu w ekran nie 'zwija się', lecz zawsze znika po ok. 3 sekundach. Może nie jest to jakieś uciążliwe, ale z innych aplikacji kojarzę to jako wygodniejsze rozwiązanie"
+5542e1,2022-06-06T20:31:14.901000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,"Dzień dobry, wczoraj aplikacja nie działała, ""utracono połączenie z serwerem"". Dzisiaj natomiast nie miałem filmiku do wyświetlania. System Android Pozdrawiam [NAME]"
+5542e1,2022-07-22T12:11:55.215000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Brak filmiku dnia 22.07.2022 Android
+559e28,2022-04-21T19:21:15.337000+02:00,vmaf99_wmorderstwo.mp4,3,,,"przypomnienia/powiadomienia nie dzialaja, obrot ekranu nie dziala w czasie ogladania"
+559e28,2022-04-27T23:18:40.610000+02:00,07_vmaf99_kraj.mp4,1,7.0,100.0,"dzisiaj film sie nie uruchamia, czarny ekran po kliknieciu ""ogladaj"""
+57ea9e,2022-06-20T06:29:58.114000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Dzień dobry. Kolejny dzień brak filmów do obejrzenia. Czy są jakieś problemy? Pozdrawiam [NAME]
+5870ea,2022-04-25T20:16:27.397000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,Filmik dzisiaj nie działa
+5870ea,2022-04-26T13:16:42.729000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,Filmik dalej nie działa
+5870ea,2022-04-27T20:38:13.979000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,Filmik nie działa
+5870ea,2022-05-26T20:19:23.575000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,"W filmiku ""szczęścia chodzą parami"" jakość była bardzo słaba, osoby na dalszym planie ledwo można było poznać. (Internet miałem bardzo dobry)"
+5870ea,2022-06-04T23:40:26.932000+02:00,27_vmaf35_marusarz.mp4,1,27.0,35.0,"Od paru dni nie dostawałem powiadomień z aplikacji, mimo że miałem ustawione na wysyłanie o 20.00 przez co zapominałem oglądać filmów."
+5870ea,2022-07-03T21:42:21.812000+02:00,01_1080p_clip_5_codec_2_quality_2_out.mp4,3,,,"Nie wiem czy tak powinno być, ale zamiast traileru filmu dostałem kilkusekundowy filmik z pieskami"
+5870ea,2022-07-04T22:25:38.039000+02:00,02_720p_clip_9_codec_2_quality_4_out.mp4,3,,,W dzisiejszym filmiku nie było dźwięku
+5c3d10,2022-07-22T09:04:12.816000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Jak to nie ma filmu na piątek(22.07.2022)?
+7d03b5,2022-05-26T19:12:29.791000+02:00,04_vmaf99_tesciowie.mp4,1,4.0,100.0,Podczas oglądania filmu w trybie pełnoekranowym po prawej stronie cały czas wyświetla się biały pasek (odpowiadający za powrót do głównego ekranu telefonu lub zmianę aplikacji).
+7d03b5,2022-05-27T19:00:10.037000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,W momencie odtworzenia filmu aplikacja nie wycisza automatycznie dźwięku z innych aplikacji (np Spotify)
+7d03b5,2022-05-31T18:34:34.779000+02:00,09_vmaf99_kraj.mp4,1,9.0,100.0,W dzisiejszym filmiku dźwięk trochę trzeszczał
+7d03b5,2022-06-11T17:42:34.350000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,Słaba jakość dzisiejszego filmu
+7d03b5,2022-06-12T20:04:03.076000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Jakość dzisiejszego filmiku była słaba
+7d03b5,2022-06-13T20:58:46.187000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Jakość video dzisiejszego filmiku była słaba
+7d03b5,2022-06-14T18:06:23.403000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,Słaba jakość obrazu w dzisiejszym filmiku
+7d03b5,2022-06-15T18:25:16.974000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Słaba jakość obrazu w dzisiejszym filmiku
+88df44,2022-06-06T16:54:53.305000+02:00,15_vmaf95_koniecswiata.mp4,1,15.0,95.0,Film który miał być wyświetlony w niedzielę w ogóle się nie wyświetlał Były problemy z aplikacją
+88df44,2022-06-13T17:37:21.718000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Słaba jakość obrazu
+88df44,2022-06-15T14:34:26.001000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Słaba jakość obrazu
+88df44,2022-06-17T17:34:07.856000+02:00,26_vmaf99_bornholm.mp4,1,26.0,100.0,Film urwał się w połowie oglądania
+88df44,2022-07-06T08:44:12.044000+02:00,045_vmaf95_underdog.mp4,2,15.0,95.0,Niektóre fragmenty filmu -obraz- gorszej jakości
+88df44,2022-07-08T09:38:45.073000+02:00,047_vmaf85_bozecialo.mp4,2,17.0,85.0,Jakość filmu (odbiór wizualny)nie była dobrej jakości
+88df44,2022-07-11T09:14:35.304000+02:00,050_vmaf70_kurier.mp4,2,20.0,70.0,Niezbyt dobra jakość obrazu
+88df44,2022-07-12T09:51:36.350000+02:00,051_vmaf65_pilsudzki.mp4,2,21.0,65.0,Słaba jakość audiowizualna
+88df44,2022-07-13T09:46:38.183000+02:00,052_vmaf60_milionera.mp4,2,22.0,60.0,Jakość obrazu nie była dobra
+88df44,2022-07-14T09:17:05.601000+02:00,053_vmaf55_mercedes.mp4,2,23.0,55.0,Słaba jakość obrazu
+88df44,2022-07-15T09:21:31.771000+02:00,054_vmaf50_szczescie.mp4,2,24.0,50.0,Słaba jakość wizualna filmu
+88df44,2022-07-17T09:30:06.771000+02:00,056_vmaf40_gold.mp4,2,26.0,40.0,Słaba jakość obrazu.
+88df44,2022-07-18T08:14:27.998000+02:00,057_vmaf35_samiecalfa.mp4,2,27.0,35.0,Bardzo słaba jakość obrazu
+88df44,2022-07-19T09:10:13.505000+02:00,058_vmaf30_wyszynski.mp4,2,28.0,30.0,Bardzo zła jakość obrazu
+88df44,2022-07-20T08:29:36.821000+02:00,059_vmaf25_sciema.mp4,2,29.0,25.0,Bardzo słaba jakość obrazu
+88df44,2022-07-21T08:51:26.377000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Bardzo słaba jakość audiowizualna filmu
+898c19,2022-05-25T09:20:22.359000+02:00,03_vmaf99_zupanic.mp4,1,3.0,100.0,"W dzisiejszym filmie miałem problemy z dźwiękiem, niektóre dialogi ciężko było zrozumieć a muzyka ""trzeszczała"""
+898c19,2022-06-02T22:55:17.563000+02:00,11_vmaf99_lokatorka.mp4,1,11.0,100.0,Dźwięk filmu startuje kilka sekund przed tym jak pojawi się obraz.
+898c19,2022-06-11T09:15:35.864000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,Jakość wideo gorsza niż zazwyczaj.
+898c19,2022-06-12T20:06:40.285000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Gorsza jakość obrazu w dzisiejszym filmie.
+898c19,2022-06-13T22:04:56.966000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,W dzisiejszym filmie jakość wideo była średnia.
+8a560b,2022-06-07T00:29:50.836000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,Nie pojawiają mi się filmy na dany dzień
+9d7d11,2022-06-19T07:01:42.183000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Brak zaplanowanego filmu
+9d7d11,2022-07-18T19:18:22.357000+02:00,16_720p_clip_3_codec_3_quality_1_out.mp4,3,,,Będę zmieniał telefon i potrzebuje przeinstalować aplikacje na inny telefon
+a711f1,2022-06-16T00:34:06.374000+02:00,25_vmaf45_drugapolowa.mp4,1,25.0,45.0,Kiepska jakoś ostatniego filmu.
+a711f1,2022-06-19T15:03:18.223000+02:00,28_vmaf30_detektyw.mp4,1,28.0,30.0,Filmik kiepskiej jakości.
+a711f1,2022-07-16T21:31:36.083000+02:00,054_vmaf50_szczescie.mp4,2,24.0,50.0,Obejrzałam filmik przed sama 24 i już po nie mogę obejrzeć filmiku z kolejnego dnia
+a711f1,2022-07-22T21:50:03.788000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,Dobry wieczór. Z jakiego powodu dziś brak filmu? Czy to celowe czy jakiś błąd w aplikacji? ;)
+bb4ea3,2022-04-21T21:19:47.271000+02:00,vmaf99_czarnaowca.mp4,3,,,"Po naciśnięciu ""oglądaj"" nie ładuje mi się film, a aplikacja przestaje odpowiadać."
+bb4ea3,2022-06-16T20:58:59.562000+02:00,058_vmaf30_wyszynski.mp4,2,28.0,30.0,"Dzień dobry,   Dziś po zwiastunie nie było żadnych pytań. Czy to planowane?"
+bb4ea3,2022-07-05T20:52:48.614000+02:00,03_720p_clip_8_codec_1_quality_4_out.mp4,3,,,"Dzień dobry,   Filmiki obecnie trwają tylko kilka sekund, trochę trudno określić czy ich treść mi się podoba tak są krótkie. Czy to zamierzony efekt?"
+bb8d0e,2022-06-06T15:43:11.624000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,"W dniu dzisiejszym (6.06) nie otrzymałam żadnego filmu do obejrzenia. Widzę napis ""wróć ponownie jutro""."
+bb8d0e,2022-06-07T09:20:11.293000+02:00,13_vmaf99_holiday.mp4,1,13.0,100.0,7.07 nie otrzymałam żadnego filmu do obejrzenia pomimo powiadomienia.
+bb8d0e,2022-07-06T17:36:23.995000+02:00,044_vmaf99_samobojcy.mp4,2,14.0,100.0,Film nie odtwarza się
+bd2092,2022-05-24T12:06:28.498000+02:00,02_vmaf99_wmorderstwo.mp4,1,2.0,100.0,"Po obejrzeniu filmu wyskakiwał komunikat ""trwa synchronizacja"", który długo się utrzymywał. Po ponownej próbie odtworzenia było to samo, dopiero za 3 razem komunikat zniknął."
+bd2092,2022-05-27T11:35:47.744000+02:00,05_vmaf99_najmro.mp4,1,5.0,100.0,"Po obejrzeniu filmu komunikat ""trwa synchronizacja"", dopiero po drugim obejrzeniu zadanie zakończyło się powodzeniem."
+bd2092,2022-06-06T23:16:12.504000+02:00,15_vmaf95_koniecswiata.mp4,1,15.0,95.0,"Najpierw był problem z otworzeniem aplikacji- była informacja o problemie, później się zawiesiła przy wypełnianiu formularza."
+bd2092,2022-06-13T11:16:17.673000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Jakość filmu nie była najlepsza- lekko rozmazany obraz.
+bd2092,2022-06-14T10:34:09.089000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,Niezbyt dobra jakość filmu- lekko rozmazany obraz.
+bd2092,2022-06-15T12:27:00.097000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Niezbyt dobra jakość-lekko rozmazany obraz.
+c42b67,2022-05-24T10:52:55.940000+02:00,02_vmaf99_wmorderstwo.mp4,1,2.0,100.0,"Dzień dobry, jestem w projekcie od wczoraj. Podczas instalowania aplikacji ustawiłam sobie przypomnienia codziennie na 9.15. Póki co ich nie otrzymuję."
+c42b67,2022-05-26T07:14:28.427000+02:00,04_vmaf99_tesciowie.mp4,1,4.0,100.0,Nadal brak powiadomień. Wczoraj miałam dużo zajęć i zapomniałam o filmie.
+c565b5,2022-07-12T00:29:32.255000+02:00,051_vmaf65_pilsudzki.mp4,2,21.0,65.0,Bardzo słaba jakość dzisiejszego filmu.
+f13081,2022-07-13T08:45:07.423000+02:00,11_720p_clip_1_codec_1_quality_5_out.mp4,3,,,"Czy w prezentowanych filmikach powinien być dźwięk, skoro w ankietach jest mowa o jakości audiowizualnej? Jeśli tak, to chyba coś nie działa."
+f75f63,2022-06-21T08:04:01.701000+02:00,30_vmaf20_wemnieseks.mp4,1,30.0,20.0,"Dzisiejszy filmik był w złej jakości, jakbym oglądała w 244p, mimo że mam dobry Internet"
+f75f63,2022-07-16T13:30:33.881000+02:00,055_vmaf45_amatorzy.mp4,2,25.0,45.0,Filmiki nie są ostre
+f7c294,2022-07-22T13:35:49.249000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,"Nie wyświetla się dzisiejszy filmik. Od rana pojawia się komunikat jakbym go obejrzała. Nie pamiętam żebym go włączyła przez przypadek w nocy więc w teorii powinien być.  Dodatkowo jakość filmów w ostatnich dniach znacznie się pogorszyła tak, że ledwie było widać twarze aktorów. Jeśli mają Państwo taką możliwość prosiłabym o wrzucanie filmików w trochę lepszej jakości ;)"
+f865c8,2022-05-26T12:01:22.313000+02:00,04_vmaf99_tesciowie.mp4,1,4.0,100.0,"Nie wiem z jakiego powodu, ale nie przychodzą mi żadne powiadomienia, a mam ustawione 3x w ciągu dnia."
+f865c8,2022-07-22T12:01:00.316000+02:00,060_vmaf20_prosterzeczy.mp4,2,30.0,20.0,"Brak filmu do obejrzenia dziś - 22.07.22, a powiadomienia o dostępnym filmie przychodzą."

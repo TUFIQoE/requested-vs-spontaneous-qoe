@@ -1,0 +1,39 @@
+user,cohort,group,asked_quality_in_phase1,os,n_phase1_sessions,n_phase2_ratings,quality_reporter_p1,n_quality_reports_p1,first_report_day,first_report_vmaf_nominal,first_report_vmaf_real,first_report_text,vmaf100_after_report
+00c2c4,early,early,False,android,27,26,False,,,,,,
+023ce0,main,A,True,ios,22,25,False,,,,,,
+0d2931,early,early,False,ios,27,26,True,1.0,21.0,65.0,69.0,Nie wiem czy to kwestia jakości połączenia ale dzisiejszy film miał dosyć słabą jakość + na początku były widoczne piksele,True
+27e23d,early,early,False,ios,27,26,True,2.0,18.0,80.0,81.0,Dziś była słaba jakość dźwięku oraz wideo,True
+343ab3,early,early,False,android,23,20,False,,,,,,
+365cd8,main,B,False,android,26,28,False,,,,,,
+3adab3,main,B,False,ios,22,24,True,1.0,30.0,20.0,26.0,"Zła jakość wideo, gdzieś 360p, może 240p, ale jestem z wifi i na pewno mam dobre połączenie",
+3fe638,main,B,False,android,23,28,False,,,,,,
+40c71e,main,B,False,android,22,25,False,,,,,,
+4d5eb7,main,B,False,android,26,27,False,,,,,,
+50bf36,main,B,False,android,24,25,False,,,,,,
+54ed7a,main,B,False,android,25,16,False,,,,,,
+5542e1,main,B,False,android,26,27,False,,,,,,
+559e28,early,early,False,android,26,24,False,,,,,,
+57ea9e,early,early,False,android,27,18,False,,,,,,
+5870ea,early,early,False,android,25,17,True,1.0,23.0,55.0,57.0,"W filmiku ""szczęścia chodzą parami"" jakość była bardzo słaba, osoby na dalszym planie ledwo można było poznać. (Internet miałem bardzo dobry)",False
+5aa56f,main,B,False,android,24,30,False,,,,,,
+5c3d10,main,B,False,android,27,29,False,,,,,,
+7d03b5,main,A,True,android,29,30,True,5.0,20.0,70.0,72.0,Słaba jakość dzisiejszego filmu,True
+88df44,main,A,True,android,29,28,True,2.0,22.0,60.0,62.0,Słaba jakość obrazu,True
+898c19,main,A,True,android,24,27,True,3.0,20.0,70.0,72.0,Jakość wideo gorsza niż zazwyczaj.,True
+8a560b,main,B,False,android,24,22,False,,,,,,
+8caa81,main,B,False,ios,26,29,False,,,,,,
+9d7d11,early,early,False,android,21,24,False,,,,,,
+a711f1,main,A,True,ios,28,26,True,2.0,25.0,45.0,48.0,Kiepska jakoś ostatniego filmu.,False
+b71508,main,B,False,android,26,28,False,,,,,,
+bb4ea3,early,early,False,android,26,25,False,,,,,,
+bb8d0e,main,B,False,android,26,22,False,,,,,,
+bd2092,main,A,True,android,25,28,True,3.0,22.0,60.0,62.0,Jakość filmu nie była najlepsza- lekko rozmazany obraz.,True
+c05b76,main,B,False,android,26,27,False,,,,,,
+c42b67,main,B,False,android,26,27,False,,,,,,
+c565b5,main,A,True,android,28,17,False,,,,,,
+d45b56,main,B,False,android,27,29,False,,,,,,
+f0ed77,main,B,False,ios,25,25,False,,,,,,
+f13081,early,early,False,ios,24,25,False,,,,,,
+f75f63,main,B,False,android,24,28,True,1.0,30.0,20.0,26.0,"Dzisiejszy filmik był w złej jakości, jakbym oglądała w 244p, mimo że mam dobry Internet",
+f7c294,main,A,True,android,27,28,False,,,,,,
+f865c8,main,A,True,ios,29,28,False,,,,,,

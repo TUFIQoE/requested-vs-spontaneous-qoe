@@ -1,0 +1,5 @@
+.Rhistory
+.RData
+*.part
+__pycache__/
+*.mp4

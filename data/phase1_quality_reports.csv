@@ -1,0 +1,22 @@
+user,date,video,phase,day,vmaf_nominal,comment,vmaf_real
+0d2931,2022-05-10T12:57:01.033000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Nie wiem czy to kwestia jakości połączenia ale dzisiejszy film miał dosyć słabą jakość + na początku były widoczne piksele,69.0
+27e23d,2022-05-07T10:08:07.650000+02:00,18_vmaf80_strachy.mp4,1,18.0,80.0,Dziś była słaba jakość dźwięku oraz wideo,81.0
+27e23d,2022-05-09T05:49:30.589000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,"Ponownie słaba jakość wideo i dźwięku. Nie jest to problem z aplikacja, ale wcześniejsze filmy były w zdecydowanie lepszej jakości oraz z lepszym dźwiękiem.",72.0
+3adab3,2022-06-21T22:28:06.772000+02:00,30_vmaf20_wemnieseks.mp4,1,30.0,20.0,"Zła jakość wideo, gdzieś 360p, może 240p, ale jestem z wifi i na pewno mam dobre połączenie",26.0
+5870ea,2022-05-26T20:19:23.575000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,"W filmiku ""szczęścia chodzą parami"" jakość była bardzo słaba, osoby na dalszym planie ledwo można było poznać. (Internet miałem bardzo dobry)",57.0
+7d03b5,2022-06-11T17:42:34.350000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,Słaba jakość dzisiejszego filmu,72.0
+7d03b5,2022-06-12T20:04:03.076000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Jakość dzisiejszego filmiku była słaba,69.0
+7d03b5,2022-06-13T20:58:46.187000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Jakość video dzisiejszego filmiku była słaba,62.0
+7d03b5,2022-06-14T18:06:23.403000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,Słaba jakość obrazu w dzisiejszym filmiku,57.0
+7d03b5,2022-06-15T18:25:16.974000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Słaba jakość obrazu w dzisiejszym filmiku,53.0
+88df44,2022-06-13T17:37:21.718000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Słaba jakość obrazu,62.0
+88df44,2022-06-15T14:34:26.001000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Słaba jakość obrazu,53.0
+898c19,2022-06-11T09:15:35.864000+02:00,20_vmaf70_marzec68.mp4,1,20.0,70.0,Jakość wideo gorsza niż zazwyczaj.,72.0
+898c19,2022-06-12T20:06:40.285000+02:00,21_vmaf65_miasto.mp4,1,21.0,65.0,Gorsza jakość obrazu w dzisiejszym filmie.,69.0
+898c19,2022-06-13T22:04:56.966000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,W dzisiejszym filmie jakość wideo była średnia.,62.0
+a711f1,2022-06-16T00:34:06.374000+02:00,25_vmaf45_drugapolowa.mp4,1,25.0,45.0,Kiepska jakoś ostatniego filmu.,48.0
+a711f1,2022-06-19T15:03:18.223000+02:00,28_vmaf30_detektyw.mp4,1,28.0,30.0,Filmik kiepskiej jakości.,29.0
+bd2092,2022-06-13T11:16:17.673000+02:00,22_vmaf60_miloscblisko.mp4,1,22.0,60.0,Jakość filmu nie była najlepsza- lekko rozmazany obraz.,62.0
+bd2092,2022-06-14T10:34:09.089000+02:00,23_vmaf55_szczesciapary.mp4,1,23.0,55.0,Niezbyt dobra jakość filmu- lekko rozmazany obraz.,57.0
+bd2092,2022-06-15T12:27:00.097000+02:00,24_vmaf50_chrzciny.mp4,1,24.0,50.0,Niezbyt dobra jakość-lekko rozmazany obraz.,53.0
+f75f63,2022-06-21T08:04:01.701000+02:00,30_vmaf20_wemnieseks.mp4,1,30.0,20.0,"Dzisiejszy filmik był w złej jakości, jakbym oglądała w 244p, mimo że mam dobry Internet",26.0

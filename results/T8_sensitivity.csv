@@ -1,0 +1,40 @@
+analysis,variant,term,OR,lo,hi,n,note
+Phase 1 hazard,main (measured VMAF),vmaf10,0.89,0.67,1.2,"455 rows, 10 events",NA
+Phase 1 hazard,main (measured VMAF),askedA,4.46,1.22,16.25,"455 rows, 10 events",NA
+Phase 1 hazard,nominal VMAF,vmaf10,0.89,0.67,1.17,"455 rows, 10 events",NA
+Phase 1 hazard,nominal VMAF,askedA,4.52,1.24,16.47,"455 rows, 10 events",NA
+Phase 1 hazard,VMAF only (no group term),vmaf10,0.95,0.71,1.28,"455 rows, 10 events",NA
+Phase 1 hazard,excluding group A,vmaf10,0.87,0.57,1.35,"361 rows, 5 events",NA
+Phase 1 hazard,main cohort only,vmaf10,0.77,0.54,1.11,"338 rows, 7 events",NA
+Phase 1 hazard,main cohort only,askedA,9.09,1.66,49.85,"338 rows, 7 events",NA
+Phase 1 hazard,+ cohort term,vmaf10,0.88,0.65,1.17,"455 rows, 10 events",NA
+Phase 1 hazard,+ cohort term,askedA,7.95,1.46,43.13,"455 rows, 10 events",NA
+Phase 1 hazard,+ cohort term,early,3.49,0.57,21.38,"455 rows, 10 events",NA
+Phase 1 hazard,excl. group B days 20-24 (other trailer order),vmaf10,0.92,0.69,1.22,"368 rows, 10 events",NA
+Phase 1 hazard,excl. group B days 20-24 (other trailer order),askedA,3.34,0.9,12.35,"368 rows, 10 events",NA
+Phase 1 reporters,A vs all others (Fisher),OR,5.65,0.88,41.21,38 participants,p = 0.036
+Phase 1 reporters,"A vs B, main cohort only (Fisher)",OR,9.5,1.09,135.5,28 participants,p = 0.020
+Phase 2 CLMM,main (corrected phase-2 VMAF),vmaf10,2.46,2.01,3,"964 ratings, 38 participants",NA
+Phase 2 CLMM,main (corrected phase-2 VMAF),interest_w,1.29,1.11,1.49,"964 ratings, 38 participants",NA
+Phase 2 CLMM,main (corrected phase-2 VMAF),interest_b,2.79,1.25,6.27,"964 ratings, 38 participants",NA
+Phase 2 CLMM,old duplicated VMAF file,vmaf10,2.44,2,2.98,"964 ratings, 38 participants",NA
+Phase 2 CLMM,old duplicated VMAF file,interest_w,1.29,1.12,1.49,"964 ratings, 38 participants",NA
+Phase 2 CLMM,old duplicated VMAF file,interest_b,2.78,1.24,6.22,"964 ratings, 38 participants",NA
+Phase 2 CLMM,nominal VMAF,vmaf10,2.35,1.95,2.84,"964 ratings, 38 participants",NA
+Phase 2 CLMM,nominal VMAF,interest_w,1.29,1.11,1.49,"964 ratings, 38 participants",NA
+Phase 2 CLMM,nominal VMAF,interest_b,2.78,1.24,6.24,"964 ratings, 38 participants",NA
+Phase 2 CLMM,main cohort only,vmaf10,2.5,2.02,3.09,"733 ratings, 28 participants",NA
+Phase 2 CLMM,main cohort only,interest_w,1.43,1.21,1.69,"733 ratings, 28 participants",NA
+Phase 2 CLMM,main cohort only,interest_b,2.35,1.05,5.26,"733 ratings, 28 participants",NA
+Phase 2 CLMM,excluding group A,vmaf10,2.34,1.89,2.89,"727 ratings, 29 participants",NA
+Phase 2 CLMM,excluding group A,interest_w,1.2,1.01,1.41,"727 ratings, 29 participants",NA
+Phase 2 CLMM,excluding group A,interest_b,2.44,0.98,6.05,"727 ratings, 29 participants",NA
+Phase 2 CLMM,+ group term,vmaf10,2.46,2.01,3,"964 ratings, 38 participants",NA
+Phase 2 CLMM,+ group term,interest_w,1.29,1.11,1.49,"964 ratings, 38 participants",NA
+Phase 2 CLMM,+ group term,interest_b,3.06,1.44,6.48,"964 ratings, 38 participants",NA
+Phase 2 CLMM,+ group term,groupA,0.34,0.11,1.01,"964 ratings, 38 participants",NA
+Phase 2 CLMM,early cohort: excl. days 16-21 (around server failure),vmaf10,2.45,2.01,2.98,"923 ratings, 38 participants",NA
+Phase 2 CLMM,early cohort: excl. days 16-21 (around server failure),interest_w,1.32,1.14,1.53,"923 ratings, 38 participants",NA
+Phase 2 CLMM,early cohort: excl. days 16-21 (around server failure),interest_b,2.56,1.17,5.6,"923 ratings, 38 participants",NA
+RQ3 rating at report,corrected VMAF,median expected rating,2.68,1.11,3.85,10 reporters,NA
+RQ3 rating at report,old duplicated VMAF,median expected rating,2.7,1.11,3.84,10 reporters,NA

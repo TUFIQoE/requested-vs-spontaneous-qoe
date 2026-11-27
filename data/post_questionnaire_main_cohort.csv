@@ -1,0 +1,29 @@
+user,date,noticed_decrease,reported,answer_pl,reason_not_reported
+023ce0,2022-06-30,yes,no,Ponieważ myślałam że niska jakość obrazu jest spowodowana przez mój telefon a nie przez aplikację.,attributed_network_or_device
+365cd8,2022-06-30,yes,no,"Myślałam że to może wina mojego telefonu, zwłaszcza że inne filmy były potem w dobrej jakości",attributed_network_or_device
+3adab3,2022-06-30,yes,yes,"Pewnego dnia(lub kilka dni) była bardzo niska jakość obrazu, na początku pomyślałam, że to moje urządzenie wywołało taki bląd, ale potem upewniłam się, że z moim internetem i telefonem wszystko w porządku i zdecydowałam zgłosić problem jakości wideo",
+3fe638,2022-07-01,no,,,
+40c71e,2022-07-01,yes,no,"Wydawało mi się, że tak ma być",believed_planned
+4d5eb7,2022-07-01,no,,,
+50bf36,2022-07-02,no,,,
+54ed7a,2022-06-30,no,,,
+5542e1,2022-06-30,yes,no,Zaznaczałem odpowiednią opcję w krótkiej ankiecie po obejrzeniu filmiku,unaware_that_it_should_be_reported
+5aa56f,2022-06-30,yes,no,"Wciąż byłem w stanie obejrzeć materiał, więc uznałem, że nie stanowi to aż tak dużego problemu.",quality_acceptable
+5c3d10,2022-06-30,yes,no,W moim odczuciu wideo się nie pogorszyło ale poprawiło się audio szczególnie przy użyciu słuchawek,quality_acceptable
+7d03b5,2022-06-30,yes,yes,Ponieważ kilka razy jakość odtwarzanych filmików była bardzo niska.,
+88df44,2022-06-30,yes,no,Jakość obrazu była zazwyczaj dobra a umiarkowana sporadycznie Uznałam że problem zgłasza  się tylko w przypadku gdy jakość jest bardzo zła lub jest problem z działającą aplikacją i nie można odtworzyć w ogóle filmu,quality_acceptable
+898c19,2022-06-30,yes,yes,Jakość była gorsza niż na początku dlatego uznałem że jest to błąd aplikacji,
+8a560b,2022-07-01,no,,,
+8caa81,2022-06-30,yes,no,"Zmiany jakości były raczej niewielkie, dlatego też ich nie zgłaszałam",quality_acceptable
+a711f1,2022-07-01,yes,yes,"Bo wspomniane było aby zgłaszać usterki i inne, jakość obrazu była kiepska wiec zgłosiłam ten fakt",
+b71508,2022-07-01,no,,,
+bb8d0e,2022-06-30,no,,,
+bd2092,2022-06-30,no,,,
+c05b76,2022-06-30,yes,no,Sądziłem że mogą to być problemy z połączeniem internetowym.,attributed_network_or_device
+c42b67,2022-06-30,no,,,
+c565b5,2022-07-04,yes,no,"W moim odczuciu nie był to problem znaczący, wpływający na odbiór i nie było to szczególnie uciążliwe",quality_acceptable
+d45b56,2022-06-30,no,,,
+f0ed77,2022-07-02,no,,,
+f75f63,2022-06-30,yes,yes,"Rozdzielczość obrazu w filmiku była niska, nie był on ostry oraz dźwięk był jak w tunelu momentami",
+f7c294,2022-07-01,yes,no,"Nie uznałam tego za problem z aplikacją. Stwierdziłam, że po prostu filmiki były wrzucane raz w lepszej, raz w gorszej rozdzielczości.",believed_planned
+f865c8,2022-06-30,yes,no,Ponieważ jakość dla mnie mimo czasem trochę niższej była wystarczająca.,quality_acceptable

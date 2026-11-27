@@ -1,0 +1,103 @@
+$reporters_by_group
+# A tibble: 3 x 3
+  group `FALSE` `TRUE`
+  <fct>   <int>  <int>
+1 B          17      2
+2 A           4      5
+3 early       7      3
+
+$fisher_A_vs_rest
+
+	Fisher's Exact Test for Count Data
+
+data:  table(group == "A", reporter)
+p-value = 0.03616
+alternative hypothesis: true odds ratio is not equal to 1
+95 percent confidence interval:
+  0.8783059 41.2132801
+sample estimates:
+odds ratio 
+  5.648631 
+
+
+$fisher_A_vs_B
+
+	Fisher's Exact Test for Count Data
+
+data:  table(group, reporter)
+p-value = 0.01958
+alternative hypothesis: two.sided
+
+
+$hazard_vmaf_only
+
+Call:
+glm(formula = event ~ vmaf10, family = binomial, data = risk)
+
+Coefficients:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -3.80167    0.32169 -11.818   <2e-16 ***
+vmaf10      -0.04779    0.15011  -0.318     0.75    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 96.133  on 454  degrees of freedom
+Residual deviance: 96.032  on 453  degrees of freedom
+AIC: 100.03
+
+Number of Fisher Scoring iterations: 6
+
+
+$hazard_vmaf_plus_A
+
+Call:
+glm(formula = event ~ vmaf10 + askedA, family = binomial, data = risk)
+
+Coefficients:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  -4.3175     0.4624  -9.337   <2e-16 ***
+vmaf10       -0.1128     0.1502  -0.751   0.4524    
+askedA        1.4950     0.6598   2.266   0.0234 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 96.133  on 454  degrees of freedom
+Residual deviance: 91.230  on 452  degrees of freedom
+AIC: 97.23
+
+Number of Fisher Scoring iterations: 7
+
+
+$hazard_by_group
+
+Call:
+glm(formula = event ~ vmaf10 + group, family = binomial, data = risk)
+
+Coefficients:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  -4.8913     0.7243  -6.753 1.45e-11 ***
+vmaf10       -0.1330     0.1481  -0.898   0.3691    
+groupA        2.0731     0.8629   2.402   0.0163 *  
+groupearly    1.2495     0.9250   1.351   0.1768    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 96.133  on 454  degrees of freedom
+Residual deviance: 89.368  on 451  degrees of freedom
+AIC: 97.368
+
+Number of Fisher Scoring iterations: 7
+
+
+$OR_h1
+                    OR       2.5 %      97.5 %
+(Intercept) 0.01333311 0.005386933  0.03300058
+vmaf10      0.89328513 0.665514665  1.19900938
+askedA      4.45945998 1.223773882 16.25037401
+

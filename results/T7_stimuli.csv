@@ -1,0 +1,61 @@
+phase,day,title,youtube_id,target_vmaf,measured_vmaf,duration_s,SI,TI,interest
+1,1,Czarna owca,w1uMibS7MDU,100,100,116,102.9,81.5,NA
+1,2,W jak morderstwo,4szvdPxgqz0,100,100,125,111.1,92,NA
+1,3,Zupa nic,8SPYj-Ykszc,100,100,125,88.1,82.9,NA
+1,4,Teściowie,AbPAhp1nyQQ,100,100,97,86.8,53.2,NA
+1,5,"Najmro. Kocha, kradnie, szanuje",m7v1AkRu_BQ,100,100,144,90.7,88.9,NA
+1,6,Żeby nie było śladów,rLhhUdHFoTo,100,100,89,84.7,64.6,NA
+1,7,Kraj,CQry5e8CmKw,100,100,136,114.8,91.8,NA
+1,8,Pitbull,j6Acvnk3s20,100,100,150,95.2,82.6,NA
+1,9,Lokatorka,D0qxq2xTHIo,100,100,146,95.1,55.4,NA
+1,10,Sonata,lsoFdNxlgS0,100,100,125,78,87.4,NA
+1,11,Holiday,vaiaXYuaTXg,100,100,104,103.7,44.1,NA
+1,12,Jakoś to będzie,6y55kffeoIA,100,100,96,109.4,67.7,NA
+1,13,To musi być miłość,eyE1bfLWRn0,100,100,140,98.2,119.8,NA
+1,14,Wolka,77i38Z2yz60,100,100,113,99.1,88.6,NA
+1,15,Koniec swiata czyli Kogel Mogel 4,daxDEl67X9M,95,95.8,123,88.6,109.7,NA
+1,16,"8 rzeczy, ktorych nie wiecie o facetach",dGG2XG2Ra_I,90,90.5,116,97.4,103.1,NA
+1,17,Mój dług,6F1rto0FQ8U,85,86.1,147,91.7,80.8,NA
+1,18,Wszystkie nasze strachy,oFTLMFuoJvs,80,81.4,109,107.5,98.4,NA
+1,19,Krime story. Love story.,7aeKBeea3k0,75,76.4,107,67.2,80.2,NA
+1,20,Marzec 68,Rce0uLZr-aM,70,72.3,103,57.2,66.7,NA
+1,21,Miasto,qPQ34l4meYg,65,69.1,105,89.2,65.8,NA
+1,22,Miłość jest blisko,uA1anvd1rX4,60,61.9,115,97.6,91.7,NA
+1,23,Szczescia chodza parami,d3t3IS3zzK8,55,57.2,116,96.5,81.9,NA
+1,24,Chrzciny,2JyualRWt_s,50,52.6,107,143,93.8,NA
+1,25,Druga polowa,a9nlYyDBDyA,45,47.6,166,91.3,72.2,NA
+1,26,Fucking bornholm,KQoDSWDzWHM,40,41.7,58,78.5,82.2,NA
+1,27,Marusarz. Tatrzański orzeł,Ysi9Do1Cvpw,35,40.4,45,99.7,135.7,NA
+1,28,Detektyw bruno,9oXVCj3fGXk,30,29.1,129,101.9,84.6,NA
+1,29,Dziewczyny z Dubaju,C3VhTYLIpF4,25,29.9,158,89.1,103.3,NA
+1,30,Bo we mnie jest seks,oz9L_1IpPME,20,26.3,91,55.3,77.7,NA
+2,1,Zenek,S3vrSHbU_Bs,100,100,95,91.4,83.3,3.41
+2,2,Psy 3. W imię zasad,eSi6gARsrgw,100,100,117,70.6,66,4.1
+2,3,25 lat niewinności,NIRbU6cmIow,100,100,139,110.4,74.7,4.16
+2,4,Jak najdalej stąd,rbi2_CjbVGA,100,100,142,185.9,106.1,4.24
+2,5,Śniegu już nigdy nie będzie,0d3-KxOILaY,100,100,110,99.9,98.6,4
+2,6,Magnezja,nVqxHQF7XVI,100,100,122,70.6,54.5,3.63
+2,7,Quebonafide,mjhi3AROmAU,100,100,98,92.8,85.7,3.97
+2,8,Ostatni komers,rNbfuw6MTSs,100,100,111,87.8,55.3,3.58
+2,9,Sweat,aXjacb8HqVU,100,100,121,84.1,97.3,3.69
+2,10,Banksterzy,OFrVQqRrVpk,100,100,143,83.3,69.3,3.52
+2,11,Polot,gqec4inTWHA,100,100,95,68.9,82.8,3.88
+2,12,Zieja,OPTnjScLdqU,100,100,90,80.9,90.9,3.5
+2,13,Każdy ma swoje lato,KvIU0kqeNzQ,100,100,112,98.3,114,3.46
+2,14,Sala samobójców. Hejter,1J-90nGlzBE,100,100,142,98.3,68.5,4.26
+2,15,Underdog,vBGXu2JqeR4,95,96.1,100,120.3,107.3,3.45
+2,16,Kobiety mafii 2,_CNwRzf0P_E,90,90.7,156,91.2,88.9,2.97
+2,17,Boże ciało,Y22lmaNA_Aw,85,85.8,113,123.7,95.1,4.22
+2,18,Jak zostałem gangsterem. Historia prawdziwa,6p8nuJ6-JDc,80,81.6,150,113.1,114.2,3.57
+2,19,Polityka,jTZgRj1D0_4,75,76.2,181,126.4,75,3.34
+2,20,Kurier,EHYkF4w3GnI,70,72.2,141,78.5,68.1,3.5
+2,21,Piłsudzki,xp2x3pRhp5o,65,67.3,104,72.9,84,3.26
+2,22,Jak poślubić milionera,y1wp5K2oZDs,60,62.1,112,84.9,78.4,3.24
+2,23,Czarny mercedes,yUVm0x-GtCQ,55,59.2,119,97.9,62.6,3.79
+2,24,Całe szczęście,WYfG8JJejDk,50,51.8,138,76.4,96.2,3.24
+2,25,Amatorzy,lgsC60CVeTc,45,46.4,100,130,80.7,3.19
+2,26,Solid gold,W1C144uAgGs,40,44.1,85,74.1,75.2,3.06
+2,27,Samiec alfa,iMz2HXkNvwA,35,36.5,65,98.7,64.7,3.27
+2,28,Wyszyński - zemsta czy przebaczenie,qDfMv93dln4,30,36.5,121,91.5,101.2,3.23
+2,29,Ściema po polsku,cwV-6kSynWE,25,27.8,79,124.7,121.5,3.2
+2,30,Proste rzeczy,q57vfeasO4I,20,24,87,95.3,76.9,3.24

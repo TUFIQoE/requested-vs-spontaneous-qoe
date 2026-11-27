@@ -1,0 +1,139 @@
+$m0
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: rating ~ vmaf10 + (1 + vmaf10 | user)
+data:    d2
+
+ link  threshold nobs logLik  AIC     niter     max.grad cond.H 
+ logit flexible  964  -963.93 1943.85 615(3034) 1.44e-03 1.7e+02
+
+Random effects:
+ Groups Name        Variance Std.Dev. Corr   
+ user   (Intercept) 3.5110   1.8738          
+        vmaf10      0.2317   0.4813   -0.651 
+Number of groups:  user 38 
+
+Coefficients:
+       Estimate Std. Error z value Pr(>|z|)    
+vmaf10  0.88882    0.08937   9.946   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2  -4.2200     0.4022 -10.492
+2|3  -0.8888     0.3318  -2.678
+3|4   1.1557     0.3339   3.461
+4|5   4.5261     0.3595  12.589
+
+$m1
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: rating ~ vmaf10 + interest_w + interest_b + (1 + vmaf10 | user) +  
+    (1 | content)
+data:    filter(d2, !is.na(interest_q1))
+
+ link  threshold nobs logLik  AIC     niter      max.grad cond.H 
+ logit flexible  964  -937.57 1897.15 1016(5948) 1.77e-03 2.0e+02
+
+Random effects:
+ Groups  Name        Variance Std.Dev. Corr   
+ user    (Intercept) 3.6568   1.9123          
+         vmaf10      0.2504   0.5004   -0.673 
+ content (Intercept) 0.3567   0.5973          
+Number of groups:  user 38,  content 30 
+
+Coefficients:
+           Estimate Std. Error z value Pr(>|z|)    
+vmaf10      0.89952    0.10217   8.804  < 2e-16 ***
+interest_w  0.25235    0.07376   3.421 0.000623 ***
+interest_b  1.02746    0.41229   2.492 0.012699 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2  -4.5092     0.4311 -10.460
+2|3  -1.1395     0.3677  -3.099
+3|4   1.0772     0.3679   2.928
+4|5   4.7242     0.3948  11.967
+
+$m2_reporter_interaction
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: rating ~ vmaf10 * reporter + interest_w + interest_b + (1 + vmaf10 |  
+    user) + (1 | content)
+data:    filter(d2, !is.na(interest_q1))
+
+ link  threshold nobs logLik  AIC     niter      max.grad cond.H 
+ logit flexible  964  -936.24 1898.47 1254(7244) 9.03e-04 3.5e+02
+
+Random effects:
+ Groups  Name        Variance Std.Dev. Corr   
+ user    (Intercept) 3.3990   1.8436          
+         vmaf10      0.2371   0.4870   -0.653 
+ content (Intercept) 0.3556   0.5963          
+Number of groups:  user 38,  content 30 
+
+Coefficients:
+                    Estimate Std. Error z value Pr(>|z|)    
+vmaf10               0.83001    0.11177   7.426 1.12e-13 ***
+reporterTRUE        -1.15179    0.71603  -1.609 0.107707    
+interest_w           0.25229    0.07375   3.421 0.000624 ***
+interest_b           1.06155    0.40924   2.594 0.009488 ** 
+vmaf10:reporterTRUE  0.25786    0.19240   1.340 0.180173    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2  -4.8210     0.4723 -10.207
+2|3  -1.4484     0.4060  -3.568
+3|4   0.7678     0.4032   1.904
+4|5   4.4141     0.4264  10.353
+
+$time_in_constant_block
+Cumulative Link Mixed Model fitted with the Laplace approximation
+
+formula: rating ~ I(day/7) + (1 | user)
+data:    filter(d2, day <= 14)
+
+ link  threshold nobs logLik  AIC    niter     max.grad cond.H 
+ logit flexible  467  -402.60 817.20 246(1002) 7.95e-06 8.0e+01
+
+Random effects:
+ Groups Name        Variance Std.Dev.
+ user   (Intercept) 2.631    1.622   
+Number of groups:  user 38 
+
+Coefficients:
+         Estimate Std. Error z value Pr(>|z|)
+I(day/7)  0.09191    0.17609   0.522    0.602
+
+Threshold coefficients:
+    Estimate Std. Error z value
+1|2  -7.0621     1.0668  -6.620
+2|3  -5.0836     0.5285  -9.619
+3|4  -2.5381     0.3686  -6.886
+4|5   1.1262     0.3510   3.208
+
+$OR_m1
+                 OR    2.5 %   97.5 %
+vmaf10     2.458418 2.012291 3.003453
+interest_w 1.287044 1.113805 1.487227
+interest_b 2.793954 1.245317 6.268425
+
+$LRT_reporter
+Likelihood ratio tests of cumulative link models:
+ 
+   formula:                                                                                  
+m1 rating ~ vmaf10 + interest_w + interest_b + (1 + vmaf10 | user) + (1 | content)           
+m2 rating ~ vmaf10 * reporter + interest_w + interest_b + (1 + vmaf10 | user) + (1 | content)
+   link: threshold:
+m1 logit flexible  
+m2 logit flexible  
+
+   no.par    AIC  logLik LR.stat df Pr(>Chisq)
+m1     11 1897.1 -937.57                      
+m2     13 1898.5 -936.24  2.6731  2     0.2627
+
