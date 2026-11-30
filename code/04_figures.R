@@ -29,9 +29,10 @@ seg <- tribble(
   "Main cohort (n=28)",  "Phase 1: degradation",          "2022-06-06", "2022-06-21",
   "Main cohort (n=28)",  "Phase 2: constant",             "2022-06-22", "2022-07-05",
   "Main cohort (n=28)",  "Phase 2: degradation",          "2022-07-06", "2022-07-21",
-  "All (n=38)",          "Short clips (lab comparison)",  "2022-07-03", "2022-10-22"
+  "Early cohort (n=10)", "Short clips (lab comparison)",  "2022-07-03", "2022-09-30",
+  "Main cohort (n=28)",  "Short clips (lab comparison)",  "2022-07-24", "2022-10-22"
 ) |> mutate(across(c(start, end), d),
-            cohort = factor(cohort, levels = rev(c("Early cohort (n=10)", "Main cohort (n=28)", "All (n=38)"))))
+            cohort = factor(cohort, levels = rev(c("Early cohort (n=10)", "Main cohort (n=28)"))))
 cols <- c("Phase 1: constant" = "#9ecae1", "Phase 1: degradation" = "#08519c",
           "Phase 2: constant" = "#fdae6b", "Phase 2: degradation" = "#a63603",
           "Short clips (lab comparison)" = "grey60")
@@ -39,15 +40,16 @@ seg$block[seg$block == "Short clips (lab comparison)"] <- "Short clips (lab comp
 g2 <- ggplot(seg) +
   geom_rect(aes(xmin = start, xmax = end + 1, ymin = as.numeric(cohort) - .35, ymax = as.numeric(cohort) + .35,
                 fill = block)) +
-  annotate("rect", xmin = d("2022-06-05"), xmax = d("2022-06-08"), ymin = .4, ymax = 3.6, alpha = .25, fill = "red") +
-  annotate("text", x = d("2022-06-06"), y = 3.75, label = "server failure", size = 3, colour = "red3") +
-  annotate("text", x = d("2022-08-04"), y = 1, label = "until 22 Oct", size = 3, hjust = 1, colour = "white") +
-  scale_y_continuous(breaks = 1:3, labels = levels(seg$cohort)) +
-  scale_x_date(date_breaks = "2 weeks", date_labels = "%d %b") +
+  annotate("rect", xmin = d("2022-06-05"), xmax = d("2022-06-08"), ymin = .5, ymax = 2.5, alpha = .25, fill = "red") +
+  annotate("text", x = d("2022-06-06"), y = 2.62, label = "server failure", size = 3, colour = "red3") +
+  annotate("text", x = d("2022-08-09"), y = 2, label = "until 30 Sep", size = 3, hjust = 1, colour = "white") +
+  annotate("text", x = d("2022-08-09"), y = 1, label = "until 22 Oct", size = 3, hjust = 1, colour = "white") +
+  scale_y_continuous(breaks = 1:2, labels = levels(seg$cohort)) +
+  scale_x_date(breaks = seq(d("2022-04-25"), d("2022-08-08"), by = "2 weeks"), date_labels = "%d %b") +
   scale_fill_manual(values = cols) +
   labs(x = NULL, y = NULL, fill = NULL) +
-  coord_cartesian(xlim = c(d("2022-04-18"), d("2022-08-05"))) +
+  coord_cartesian(xlim = c(d("2022-04-18"), d("2022-08-10")), ylim = c(.55, 2.7)) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank()) +
   guides(fill = guide_legend(nrow = 2))
-ggsave("results/figures/F0_timeline.png", g2, width = 7, height = 2.8, dpi = 300)
+ggsave("results/figures/F0_timeline.png", g2, width = 7, height = 2.5, dpi = 300)
 cat("ok\n")
